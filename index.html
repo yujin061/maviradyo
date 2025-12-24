@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eskişehir Mavi Radyo Dinle</title>
+    <style>
+        /* Sayfayı ortalamak ve basit bir stil vermek için */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+            background-color: #f0f2f5;
+            text-align: center;
+        }
+        .player-container {
+            padding: 40px;
+            border-radius: 12px;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h1 {
+            margin-top: 0;
+            color: #333;
+        }
+        /* Ses oynatıcısının kendisi */
+        audio {
+            width: 100%;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="player-container">
+        <h1>Eskişehir Mavi Radyo</h1>
+        <p>Yayını başlatmak için Oynat (▶) düğmesine basın.</p>
+        
+        <!-- İşte sihirli kısım! Gerçek link burada gizli -->
+        <audio controls autoplay>
+            <source src="https://radyo.yayindakiler.com:3140" type="audio/mpeg">
+            Tarayıcınız bu ses formatını desteklemiyor.
+        </audio>
+    </div>
+
+</body>
+</html>
